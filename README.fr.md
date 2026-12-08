@@ -12,7 +12,7 @@ Pas de domaine ? Appuyez sur Entrée à la question du domaine : l'installeur ut
 sudo bash install.sh --domain n8n.exemple.fr --email vous@exemple.fr --timezone Europe/Paris
 ```
 
-[English version](README.md)
+[English](README.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Русский](README.ru.md)
 
 ## Ce qu'il fait
 
@@ -63,7 +63,7 @@ Chaque nuit vers 03:15 (minuteur systemd `n8n-backup.timer`), gardées 14 jours 
 | `--swap TAILLE` | proposé sous 2 Go | Taille du swap, ex. `2G` |
 | `--keep N` | 14 | Sauvegardes gardées |
 | `-y`, `--yes` | | Aucune question |
-| `--lang en\|fr` | selon `$LANG` | Langue des messages |
+| `--lang en\|fr\|de\|es\|it\|pt\|ru` | selon `$LANG` | Langue des messages |
 
 ## Prérequis
 
@@ -105,7 +105,7 @@ Chaque version est installée sur une VM Debian 13 neuve : installation, `n8n-ct
 
 ## Contribuer
 
-Issues et pull requests bienvenues. Gardez un seul fichier, `shellcheck` propre, les messages en anglais et en français avec `T "..." "..."`, et testez sur une VM neuve. Les idées se discutent dans les [Discussions](https://github.com/ACL-Cloud/n8n-installer/discussions).
+Issues et pull requests bienvenues. Gardez un seul fichier, `shellcheck` propre, les messages dans les 7 langues avec `T "english" "français" "deutsch" "español" "italiano" "português" "русский"` (l'anglais sert de secours quand une traduction manque), et testez sur une VM neuve. Les idées se discutent dans les [Discussions](https://github.com/ACL-Cloud/n8n-installer/discussions).
 
 ## Hébergement
 
